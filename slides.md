@@ -16,13 +16,17 @@ layout: d-intro
 
 Welcome to the presentation showcasing **@d0rich/esprit-design** and **d0rich.me** layouts directly inside Slidev.
 
-<div class="flex gap-4 mt-6">
-  <DBtn class="bg-white text-green-900 font-bold px-5 py-2.5 sharp-shadow ss-br-2 ss-black">
-    Get Started
-  </DBtn>
-  <DBtn class="bg-green-950 text-white px-5 py-2.5 sharp-shadow ss-br-2 ss-black">
-    Explore Layouts
-  </DBtn>
+<div class="flex gap-6 mt-6">
+  <DWrapShape shape-class="d-chip bg-white" filter-class="sharp-shadow ss-br-2 ss-black">
+    <DBtn class="text-green-900 font-bold px-5 py-2.5">
+      Get Started
+    </DBtn>
+  </DWrapShape>
+  <DWrapShape shape-class="d-chip bg-green-950" filter-class="sharp-shadow ss-br-2 ss-black">
+    <DBtn class="text-white font-bold px-5 py-2.5">
+      Explore Layouts
+    </DBtn>
+  </DWrapShape>
 </div>
 
 ---
@@ -74,13 +78,17 @@ layout: d-story
     "Design is not just what it looks like and feels like. Design is how it works."
   </DQuote>
 
-  <div class="mt-8 flex justify-center gap-4">
-    <DBtn class="bg-neutral-950 text-yellow-300 font-bold px-6 py-2.5 sharp-shadow ss-br-2 ss-black">
-      Read Full Story
-    </DBtn>
-    <DBtn class="bg-amber-600 text-white font-bold px-6 py-2.5 sharp-shadow ss-br-2 ss-black">
-      Changelog
-    </DBtn>
+  <div class="mt-8 flex justify-center gap-6">
+    <DWrapShape shape-class="bg-neutral-950" filter-class="sharp-shadow ss-br-2 ss-black">
+      <DBtn class="text-yellow-300 font-bold px-6 py-2.5">
+        Read Full Story
+      </DBtn>
+    </DWrapShape>
+    <DWrapShape shape-class="bg-amber-600" filter-class="sharp-shadow ss-br-2 ss-black">
+      <DBtn class="text-white font-bold px-6 py-2.5">
+        Changelog
+      </DBtn>
+    </DWrapShape>
   </div>
 </div>
 
