@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import { DAnimationFloatingLetter } from '@d0rich/esprit-design'
+import DBackgroundLine from '../components/DBackgroundLine.vue'
 
 defineProps<{
   class?: string
@@ -7,25 +8,40 @@ defineProps<{
 </script>
 
 <template>
-  <div class="slidev-layout d-content h-full w-full relative overflow-hidden font-dialog text-white">
-    <!-- Floating Letters & Lines in Background -->
-    <div class="absolute inset-0 pointer-events-none opacity-25 z-0" aria-hidden="true">
-      <DAnimationFloatingLetter class="absolute w-44 top-6 left-12" path-class="fill-cyan-500" />
-      <DAnimationFloatingLetter class="absolute w-36 bottom-12 right-20" path-class="fill-red-500" />
-      <DAnimationFloatingLetter class="absolute w-52 top-1/3 right-1/4 opacity-40" path-class="fill-green-500" />
-      <svg
-        height="100%"
-        width="100%"
-        class="absolute top-0 w-full h-full sharp-shadow ss-r-4 ss-b-2"
-        viewBox="70 0 10 100"
-        preserveAspectRatio="xMidYMin"
-      >
-        <rect class="fill-red-700/60 transition-colors" x="0" y="0" width="100" height="100" />
-      </svg>
+  <div class="slidev-layout d-content h-full w-full relative font-dialog text-white">
+    <!-- Background Line (Fully opaque, centered) -->
+    <DBackgroundLine preset="sections" color="fill-red-700" />
+
+    <!-- Dynamic Letter Shapes copied directly from d0rich.me ContentSection -->
+    <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+      <DAnimationFloatingLetter
+        class="absolute w-56 inset-0 left-1/3 mx-auto"
+        path-class="fill-red-700"
+      />
+      <DAnimationFloatingLetter
+        class="absolute w-32 inset-0 bottom-1/2 right-2/3 m-auto"
+        path-class="fill-cyan-500"
+      />
+      <DAnimationFloatingLetter
+        class="absolute w-52 inset-0 left-1/3 m-auto"
+        path-class="fill-red-800"
+      />
+      <DAnimationFloatingLetter
+        class="absolute w-60 inset-0 bottom-1/3 left-3/4 m-auto"
+        path-class="fill-cyan-600"
+      />
+      <DAnimationFloatingLetter
+        class="absolute w-48 inset-0 top-1/2 right-1/3 m-auto"
+        path-class="fill-green-600"
+      />
+      <DAnimationFloatingLetter
+        class="absolute w-80 inset-0 top-3/4 left-1/4 m-auto"
+        path-class="fill-red-700"
+      />
     </div>
 
     <!-- Slide Content -->
-    <div class="relative z-10 h-full w-full flex flex-col p-10 overflow-y-auto" :class="$props.class">
+    <div class="relative z-10 h-full w-full flex flex-col p-10" :class="$props.class">
       <slot />
     </div>
   </div>

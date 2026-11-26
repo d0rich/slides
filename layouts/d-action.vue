@@ -8,14 +8,15 @@ defineProps<{
 
 <template>
   <div class="slidev-layout d-action h-full w-full relative overflow-hidden font-dialog text-white">
-    <!-- Red persona background styling with hypnosis and halftone overlay -->
-    <div class="absolute inset-0 pointer-events-none opacity-30 z-0 overflow-hidden" aria-hidden="true">
-      <DAnimationHypnosis class="absolute -right-20 -bottom-20 w-[450px] rotate-45" />
+    <!-- Red persona background styling with hypnosis and semitransparent halftone overlay -->
+    <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
       <div class="absolute inset-0 d-dots-overlay opacity-20" />
+      <DAnimationHypnosis class="absolute -right-24 -bottom-24 w-[480px] rotate-45" />
+      <DAnimationHypnosis class="absolute -left-20 -top-20 w-80 -rotate-12" />
     </div>
 
     <!-- Slide Content -->
-    <div class="relative z-10 h-full w-full flex flex-col p-10 overflow-y-auto" :class="$props.class">
+    <div class="relative z-10 h-full w-full flex flex-col p-10 overflow-hidden" :class="$props.class">
       <slot />
     </div>
   </div>

@@ -14,7 +14,7 @@ defineProps<{
     <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-red-600 via-amber-500 to-cyan-500 z-20" />
 
     <!-- Slide Content -->
-    <div class="relative z-10 h-full w-full flex flex-col p-10 overflow-y-auto" :class="$props.class">
+    <div class="relative z-10 h-full w-full flex flex-col p-10 overflow-hidden" :class="$props.class">
       <slot />
     </div>
 

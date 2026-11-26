@@ -5,6 +5,7 @@ info: |
   Presenting esprit-design components & d0rich.me layouts in Slidev.
 transition: slide-left
 layout: d-intro
+colorSchema: light
 ---
 
 # Nikolai Dorofeev
@@ -36,11 +37,11 @@ layout: d-essence
 # Essence & Architecture
 
 <div class="grid grid-cols-2 gap-8 max-w-4xl mx-auto items-start mt-6">
-  <DCard class="sharp-shadow ss-br-2 ss-cyan-900 bg-white/95 text-neutral-900 p-6">
+  <DCard class="force-light" filter-class="sharp-shadow ss-br-2 ss-cyan-900">
     <DCardTitle class="text-2xl font-bold font-serif mb-2">
       Expressive Geometry
     </DCardTitle>
-    <p class="text-neutral-700 leading-relaxed">
+    <p class="text-neutral-800 leading-relaxed">
       Polygonal styling inspired by Persona 5 with dynamic clip paths and sharp offset shadows.
     </p>
     <div class="mt-6 flex gap-2">
@@ -49,11 +50,11 @@ layout: d-essence
     </div>
   </DCard>
 
-  <DCard class="sharp-shadow ss-br-2 ss-cyan-900 bg-white/95 text-neutral-900 p-6">
+  <DCard class="force-light" filter-class="sharp-shadow ss-br-2 ss-cyan-900">
     <DCardTitle class="text-2xl font-bold font-serif mb-2">
       Interactive Animations
     </DCardTitle>
-    <p class="text-neutral-700 leading-relaxed">
+    <p class="text-neutral-800 leading-relaxed">
       Smooth GSAP transitions, hypnotic rotating geometries, and floating letters.
     </p>
     <div class="mt-6 flex gap-2">
@@ -69,27 +70,45 @@ layout: d-story
 
 # Story & Evolution
 
-<div class="max-w-3xl mx-auto mt-6">
-  <DAlert class="mb-6 sharp-shadow ss-br-2 ss-yellow-900" type="warning">
-    <strong>Design System Milestone:</strong> @d0rich/esprit-design v1.0.0 is officially integrated into Slidev presentations!
-  </DAlert>
+<div class="grid grid-cols-2 gap-8 max-w-4xl mx-auto items-start mt-6">
+  <DCard class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
+    <DCardTitle class="text-2xl font-bold font-serif mb-2">
+      Design Evolution
+    </DCardTitle>
+    <p class="leading-relaxed">
+      From custom UI components to a full design system with seamless X-Ray character silhouettes.
+    </p>
+    <div class="mt-6 flex gap-2">
+      <DChip class="bg-yellow-500 text-yellow-950 text-xs">Milestone</DChip>
+      <DChip class="bg-amber-100 text-amber-900 text-xs">v1.0.0</DChip>
+    </div>
+  </DCard>
 
-  <DQuote class="text-neutral-900 bg-white/80 p-6 sharp-shadow ss-br-2 ss-yellow-900 font-dialog text-lg">
-    "Design is not just what it looks like and feels like. Design is how it works."
-  </DQuote>
+  <DCard class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
+    <DCardTitle class="text-2xl font-bold font-serif mb-2">
+      Slidev Integration
+    </DCardTitle>
+    <p class="leading-relaxed">
+      Bringing reactive layouts, polygon lines, and interactive typography into developer slides.
+    </p>
+    <div class="mt-6 flex gap-2">
+      <DChip class="bg-amber-600 text-white text-xs">Slidev</DChip>
+      <DChip class="bg-amber-100 text-amber-900 text-xs">Vue 3</DChip>
+    </div>
+  </DCard>
+</div>
 
-  <div class="mt-8 flex justify-center gap-6">
-    <DWrapShape shape-class="bg-neutral-950" filter-class="sharp-shadow ss-br-2 ss-black">
-      <DBtn class="text-yellow-300 font-bold px-6 py-2.5">
-        Read Full Story
-      </DBtn>
-    </DWrapShape>
-    <DWrapShape shape-class="bg-amber-600" filter-class="sharp-shadow ss-br-2 ss-black">
-      <DBtn class="text-white font-bold px-6 py-2.5">
-        Changelog
-      </DBtn>
-    </DWrapShape>
-  </div>
+<div class="mt-8 flex justify-center gap-6">
+  <DWrapShape shape-class="bg-neutral-950" filter-class="sharp-shadow ss-br-2 ss-black">
+    <DBtn class="text-yellow-300 font-bold px-6 py-2.5">
+      Read Full Story
+    </DBtn>
+  </DWrapShape>
+  <DWrapShape shape-class="bg-amber-600" filter-class="sharp-shadow ss-br-2 ss-black">
+    <DBtn class="text-white font-bold px-6 py-2.5">
+      Changelog
+    </DBtn>
+  </DWrapShape>
 </div>
 
 ---
@@ -99,7 +118,7 @@ layout: d-content
 # Content & Interactive Lists
 
 <div class="grid grid-cols-2 gap-8 max-w-4xl mx-auto mt-6">
-  <div class="bg-neutral-900/90 p-6 rounded-lg sharp-shadow ss-br-2 ss-black border border-neutral-700">
+  <DWrapShape shape-class="bg-neutral-900" filter-class="sharp-shadow ss-br-2 ss-black" class="p-6">
     <h3 class="text-xl font-bold font-serif text-cyan-400 mb-4">DActionsList</h3>
     <DActionsList
       :actions="[
@@ -108,9 +127,9 @@ layout: d-content
         { title: 'd0rich.me Portal' }
       ]"
     />
-  </div>
+  </DWrapShape>
 
-  <div class="bg-neutral-900/90 p-6 rounded-lg sharp-shadow ss-br-2 ss-black border border-neutral-700 overflow-visible">
+  <DWrapShape shape-class="bg-neutral-900" filter-class="sharp-shadow ss-br-2 ss-black" class="p-6 overflow-visible">
     <h3 class="text-xl font-bold font-serif text-red-400 mb-4">DActionsFan</h3>
     <DActionsFan
       :actions="[
@@ -119,7 +138,7 @@ layout: d-content
         { title: 'Interactive Web' }
       ]"
     />
-  </div>
+  </DWrapShape>
 </div>
 
 ---
@@ -128,9 +147,9 @@ layout: d-action
 
 # Action & Persona Style
 
-<div class="flex items-center justify-around max-w-4xl mx-auto mt-8">
-  <div class="w-56 h-56 flex flex-col items-center justify-center">
-    <DCharacter pose="action" color="cyan" class="w-48 h-48 sharp-shadow ss-br-2 ss-black" />
+<div class="flex items-center justify-around max-w-5xl mx-auto mt-6">
+  <div class="w-64 h-64 flex flex-col items-center justify-center">
+    <DCharacter pose="action" color="cyan" class="w-56 h-56 sharp-shadow ss-br-3 ss-black" />
     <span class="text-xs font-mono text-cyan-200 mt-2">Action Shape</span>
   </div>
 
@@ -144,8 +163,8 @@ layout: d-action
     />
   </div>
 
-  <div class="w-56 h-56 flex flex-col items-center justify-center">
-    <DCharacter pose="idle" color="yellow" class="w-48 h-48 sharp-shadow ss-br-2 ss-black" />
+  <div class="w-64 h-64 flex flex-col items-center justify-center">
+    <DCharacter pose="idle" color="yellow" class="w-56 h-56 sharp-shadow ss-br-3 ss-black" />
     <span class="text-xs font-mono text-yellow-200 mt-2">Idle Shape</span>
   </div>
 </div>

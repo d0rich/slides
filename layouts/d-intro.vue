@@ -1,4 +1,6 @@
 <script setup lang="ts">
+import DAvatar from '../components/DAvatar.vue'
+
 defineProps<{
   class?: string
 }>()
@@ -10,15 +12,13 @@ defineProps<{
     <div class="d-intro__banner flex-none w-[34%] h-full relative flex items-center justify-center p-6">
       <div class="relative z-10 flex flex-col items-center justify-center">
         <slot name="left">
-          <div class="w-36 h-36 rounded-full border-4 border-white shadow-2xl flex items-center justify-center bg-black/40 backdrop-blur-sm overflow-hidden">
-            <span class="text-6xl font-bold font-serif text-white tracking-widest">d0</span>
-          </div>
+          <DAvatar class="w-56 h-56 sharp-shadow ss-br-2 ss-black" />
         </slot>
       </div>
     </div>
 
     <!-- Right Content Area -->
-    <div class="d-intro__content flex-1 h-full flex flex-col justify-center px-12 py-8 overflow-y-auto" :class="$props.class">
+    <div class="d-intro__content flex-1 h-full flex flex-col justify-center px-12 py-8 overflow-hidden" :class="$props.class">
       <slot />
     </div>
   </div>

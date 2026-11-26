@@ -22,6 +22,8 @@ import {
 } from '@d0rich/esprit-design'
 import DCharacter from '../components/DCharacter.vue'
 import DMask from '../components/DMask.vue'
+import DBackgroundLine from '../components/DBackgroundLine.vue'
+import DAvatar from '../components/DAvatar.vue'
 
 export default defineAppSetup(({ app }) => {
   const components: Record<string, any> = {
@@ -45,7 +47,9 @@ export default defineAppSetup(({ app }) => {
     DAnimationHypnosis,
     DAnimationFloatingLetter,
     DCharacter,
-    DMask
+    DMask,
+    DBackgroundLine,
+    DAvatar
   }
 
   for (const [name, component] of Object.entries(components)) {
