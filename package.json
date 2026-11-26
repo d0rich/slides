@@ -8,9 +8,14 @@
     "export": "slidev export"
   },
   "dependencies": {
+    "@d0rich/esprit-design": "1.0.0",
+    "@iconify/vue": "^5.0.5",
     "@slidev/cli": "^53.1.0",
     "@slidev/theme-default": "latest",
     "@slidev/theme-seriph": "latest",
+    "@vueuse/core": "^15.1.0",
+    "gsap": "^3.15.1",
+    "playwright-chromium": "^1.65.1",
     "vue": "^3.5.33"
   }
 }

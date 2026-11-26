@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Arsenal:ital,wght@0,400;0,700;1,400;1,700&family=JetBrains+Mono:ital,wght@0,400;0,700;1,400&family=Roboto+Slab:wght@300;400;700;900&family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400&display=swap');
+@import '@d0rich/esprit-design/dist/style.pure.css';
+
+:root {
+  /* Fonts */
+  --font-dialog: 'Arsenal', 'Noto Color Emoji', 'Segoe UI', 'San Francisco', Roboto, Arial, sans-serif;
+  --font-sans: 'Roboto', 'Noto Color Emoji', sans-serif;
+  --font-serif: 'Roboto Slab', 'Noto Color Emoji', serif;
+  --font-mono: 'JetBrains Mono', 'Noto Color Emoji', monospace;
+
+  /* Character & X-Ray Background Masks (d0rich.me aesthetic) */
+  --d-card-x-ray--idle__position: calc(60vw - 50vh) -25vh / auto 150vh no-repeat fixed;
+  --d-card-x-ray--idle__color: url('/img/character/idle-shape-yellow-400.svg') var(--d-card-x-ray--idle__position);
+  --d-card-x-ray--idle__white: url('/img/character/idle-shape-white.svg') var(--d-card-x-ray--idle__position);
+  --d-card-x-ray--action__position: center / auto 100vh no-repeat fixed;
+  --d-card-x-ray--action__color: url('/img/character/action-shape-cyan-400.svg') var(--d-card-x-ray--action__position);
+  --d-card-x-ray--action__white: url('/img/character/action-shape-white.svg') var(--d-card-x-ray--action__position);
+
+  /* Sharp Shadow default vars */
+  --tw-ss-x-offset: 0px;
+  --tw-ss-y-offset: 0px;
+  --tw-ss-color: #000;
+  --tw-drop-shadow: drop-shadow(var(--tw-ss-x-offset) var(--tw-ss-y-offset) 0px var(--tw-ss-color));
+}
+
+.font-dialog {
+  font-family: var(--font-dialog);
+}
+
+.font-serif {
+  font-family: var(--font-serif);
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Sharp shadow plugin implementation */
+.sharp-shadow {
+  --tw-drop-shadow: drop-shadow(var(--tw-ss-x-offset, 0px) var(--tw-ss-y-offset, 0px) 0px var(--tw-ss-color, #000));
+  filter: var(--tw-drop-shadow);
+}
+
+/* Directions & Offsets (step = 4px) */
+.ss-r-1 { --tw-ss-x-offset: 4px; }
+.ss-r-2 { --tw-ss-x-offset: 8px; }
+.ss-r-3 { --tw-ss-x-offset: 12px; }
+.ss-r-4 { --tw-ss-x-offset: 16px; }
+.ss-r-5 { --tw-ss-x-offset: 20px; }
+
+.ss-l-1 { --tw-ss-x-offset: -4px; }
+.ss-l-2 { --tw-ss-x-offset: -8px; }
+.ss-l-3 { --tw-ss-x-offset: -12px; }
+.ss-l-4 { --tw-ss-x-offset: -16px; }
+.ss-l-5 { --tw-ss-x-offset: -20px; }
+
+.ss-b-1 { --tw-ss-y-offset: 4px; }
+.ss-b-2 { --tw-ss-y-offset: 8px; }
+.ss-b-3 { --tw-ss-y-offset: 12px; }
+.ss-b-4 { --tw-ss-y-offset: 16px; }
+.ss-b-5 { --tw-ss-y-offset: 20px; }
+
+.ss-t-1 { --tw-ss-y-offset: -4px; }
+.ss-t-2 { --tw-ss-y-offset: -8px; }
+.ss-t-3 { --tw-ss-y-offset: -12px; }
+.ss-t-4 { --tw-ss-y-offset: -16px; }
+.ss-t-5 { --tw-ss-y-offset: -20px; }
+
+.ss-br-1 { --tw-ss-x-offset: 4px; --tw-ss-y-offset: 4px; }
+.ss-br-2 { --tw-ss-x-offset: 8px; --tw-ss-y-offset: 8px; }
+.ss-br-3 { --tw-ss-x-offset: 12px; --tw-ss-y-offset: 12px; }
+.ss-br-4 { --tw-ss-x-offset: 16px; --tw-ss-y-offset: 16px; }
+.ss-br-5 { --tw-ss-x-offset: 20px; --tw-ss-y-offset: 20px; }
+
+.ss-bl-1 { --tw-ss-x-offset: -4px; --tw-ss-y-offset: 4px; }
+.ss-bl-2 { --tw-ss-x-offset: -8px; --tw-ss-y-offset: 8px; }
+.ss-bl-3 { --tw-ss-x-offset: -12px; --tw-ss-y-offset: 12px; }
+.ss-bl-4 { --tw-ss-x-offset: -16px; --tw-ss-y-offset: 16px; }
+.ss-bl-5 { --tw-ss-x-offset: -20px; --tw-ss-y-offset: 20px; }
+
+.ss-tr-1 { --tw-ss-x-offset: 4px; --tw-ss-y-offset: -4px; }
+.ss-tr-2 { --tw-ss-x-offset: 8px; --tw-ss-y-offset: -8px; }
+.ss-tr-3 { --tw-ss-x-offset: 12px; --tw-ss-y-offset: -12px; }
+.ss-tr-4 { --tw-ss-x-offset: 16px; --tw-ss-y-offset: -16px; }
+.ss-tr-5 { --tw-ss-x-offset: 20px; --tw-ss-y-offset: -20px; }
+
+.ss-tl-1 { --tw-ss-x-offset: -4px; --tw-ss-y-offset: -4px; }
+.ss-tl-2 { --tw-ss-x-offset: -8px; --tw-ss-y-offset: -8px; }
+.ss-tl-3 { --tw-ss-x-offset: -12px; --tw-ss-y-offset: -12px; }
+.ss-tl-4 { --tw-ss-x-offset: -16px; --tw-ss-y-offset: -16px; }
+.ss-tl-5 { --tw-ss-x-offset: -20px; --tw-ss-y-offset: -20px; }
+
+/* Sharp shadow colors */
+.ss-black { --tw-ss-color: #000; }
+.ss-white { --tw-ss-color: #fff; }
+.ss-red-500 { --tw-ss-color: #ef4444; }
+.ss-red-600 { --tw-ss-color: #dc2626; }
+.ss-red-700 { --tw-ss-color: #b91c1c; }
+.ss-red-800 { --tw-ss-color: #991b1b; }
+.ss-red-900 { --tw-ss-color: #7f1d1d; }
+
+.ss-cyan-400 { --tw-ss-color: #22d3ee; }
+.ss-cyan-500 { --tw-ss-color: #06b6d4; }
+.ss-cyan-600 { --tw-ss-color: #0891b2; }
+.ss-cyan-700 { --tw-ss-color: #0e7490; }
+.ss-cyan-800 { --tw-ss-color: #155e75; }
+.ss-cyan-900 { --tw-ss-color: #164e63; }
+
+.ss-yellow-400 { --tw-ss-color: #facc15; }
+.ss-yellow-500 { --tw-ss-color: #eab308; }
+.ss-yellow-600 { --tw-ss-color: #ca8a04; }
+.ss-yellow-700 { --tw-ss-color: #a16207; }
+.ss-yellow-800 { --tw-ss-color: #854d0e; }
+.ss-yellow-900 { --tw-ss-color: #713f12; }
+
+.ss-green-500 { --tw-ss-color: #22c55e; }
+.ss-green-600 { --tw-ss-color: #16a34a; }
+.ss-green-700 { --tw-ss-color: #15803d; }
+.ss-green-800 { --tw-ss-color: #166534; }
+.ss-green-900 { --tw-ss-color: #14532d; }
+
+.ss-neutral-800 { --tw-ss-color: #262626; }
+.ss-neutral-900 { --tw-ss-color: #171717; }
+.ss-neutral-950 { --tw-ss-color: #0a0a0a; }
+
+/* Dot pattern overlay */
+.d-dots-overlay {
+  background: url('data:image/svg+xml;utf8,<svg width="100" height="100" transform="rotate(0)" opacity="0.2" version="1.1" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><g fill="%23250E17"><circle cx="25" cy="25" r="12.5"/><circle cx="75" cy="75" r="12.5"/><circle cx="75" cy="25" r="12.5"/><circle cx="25" cy="75" r="12.5"/></g></svg>');
+  background-size: 2rem;
+}
+
+.d-dots-overlay-white {
+  background: url('data:image/svg+xml;utf8,<svg width="100" height="100" transform="rotate(0)" opacity="0.12" version="1.1" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><g fill="%23FFFFFF"><circle cx="25" cy="25" r="12.5"/><circle cx="75" cy="75" r="12.5"/><circle cx="75" cy="25" r="12.5"/><circle cx="25" cy="75" r="12.5"/></g></svg>');
+  background-size: 2rem;
+}
