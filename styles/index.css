@@ -291,4 +291,24 @@ blockquote.d-blockquote,
   @apply bg-neutral-900 text-amber-400;
 }
 
+/* Background Polyline colors */
+.d-background-line-fill.bg-black {
+  background-color: #000000 !important;
+}
+.d-background-line-fill.bg-neutral-900 {
+  background-color: #171717 !important;
+}
+.d-background-line-fill.bg-neutral-300 {
+  background-color: #d4d4d4 !important;
+}
+.d-background-line-fill.bg-neutral-200 {
+  background-color: #e5e5e5 !important;
+}
+.d-background-line-fill.bg-white {
+  background-color: #ffffff !important;
+}
+.d-background-line-fill.bg-neutral-700 {
+  background-color: #404040 !important;
+}
+
 

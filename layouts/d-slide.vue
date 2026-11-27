@@ -15,6 +15,7 @@ const props = withDefaults(
     bg?: string
     polyline?: boolean
     polylinePreset?: 'sections' | 'skills' | 'custom'
+    polylineColor?: string
     floatingLetters?: boolean
     character?: 'idle' | 'action' | 'profi' | 'none'
     characterPosition?: 'right' | 'left' | 'center'
@@ -76,10 +77,12 @@ const bgStyle = computed(() => {
   return { background: 'radial-gradient(#22d3ee, #0e7490)' }
 })
 
-// Polyline on colored background should be white or light
+// Polyline on colored background: contrast against background and text
 const polylineColorClass = computed(() => {
-  if (props.color === 'neutral') return 'fill-neutral-700'
-  return 'fill-white'
+  if (props.polylineColor) return props.polylineColor
+  if (props.color === 'neutral') return 'bg-neutral-700'
+  if (props.color === 'red') return 'bg-neutral-300'
+  return 'bg-white'
 })
 
 // Background elements on colored bg should be white or light

@@ -7,7 +7,7 @@ defineProps<{
 </script>
 
 <template>
-  <div class="slidev-layout d-intro h-full w-full flex flex-row font-dialog text-white">
+  <div class="slidev-layout d-intro h-full w-full flex flex-row font-dialog text-white !p-0">
     <!-- Left Polygon Banner with d-bw background -->
     <div class="d-intro__banner flex-none w-[34%] h-full relative flex items-center justify-center p-6">
       <div class="relative z-10 flex flex-col items-center justify-center">
@@ -27,6 +27,7 @@ defineProps<{
 <style scoped>
 .d-intro {
   background: radial-gradient(#22c55e, #15803d);
+  padding: 0 !important;
 }
 
 .d-intro__banner {

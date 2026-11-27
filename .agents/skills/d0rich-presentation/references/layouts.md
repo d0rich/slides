@@ -12,8 +12,9 @@ The primary layout used for presentation slides. It handles backgrounds, decorat
 | `compactTitle` | `boolean` | `false` | Sets heading to `text-3xl` with `mb-3` and top padding `pt-6` (recommended for content-heavy slides) |
 | `titleCompact` | `boolean` | `false` | Alias for `compactTitle` |
 | `titleSize` | `'default' \| 'compact' \| 'sm' \| 'xs'` | `'default'` | Fine-grained heading scale (`'xs'` = `text-2xl`, `pt-4`) |
-| `polyline` | `boolean` | `false` | Enables white angular polygon background cut with sharp black shadow |
+| `polyline` | `boolean` | `false` | Enables angular polygon background cut with sharp shadow |
 | `polylinePreset`| `'sections' \| 'skills' \| 'custom'` | `'sections'` | Polygon vertex geometry |
+| `polylineColor` | `string` | auto | Polygon fill color (defaults to `'bg-neutral-300'` (light gray) on red bg for clean contrast against red and white letters, `'bg-neutral-700'` on neutral, `'bg-white'` on other backgrounds) |
 | `floatingLetters`| `boolean` | `false` | Renders floating white Persona 'D' letters with varied opacities |
 | `character` | `'idle' \| 'action' \| 'profi' \| 'none'` | `'none'` | Vector silhouette pose |
 | `characterPosition`| `'right' \| 'left' \| 'center'` | `'right'` | Character placement |
@@ -31,7 +32,7 @@ The primary layout used for presentation slides. It handles backgrounds, decorat
 ## 2. `d-intro` (Title / Cover Slide Layout)
 
 A split layout designed for the first slide:
-- **Left Side (34%)**: High-contrast black-and-white polygonal banner with centered avatar (`<DAvatar>`) and sharp shadow.
+- **Left Side (34%)**: High-contrast black-and-white polygonal banner with centered avatar (`<DAvatar>`) and sharp shadow. Flush against the top, left, and bottom edges (`!p-0`).
 - **Right Side (66%)**: Slide title, metadata chips, description, and primary call-to-action buttons (`<DBtn>`).
 
 ```yaml
