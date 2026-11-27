@@ -10,7 +10,6 @@ import {
   DPagination,
   DStats,
   DAlert,
-  DQuote,
   DActionsList,
   DActionsFan,
   DWrapFocusHighlight,
@@ -27,6 +26,7 @@ import DMask from '../components/DMask.vue'
 import DBackgroundLine from '../components/DBackgroundLine.vue'
 import DAvatar from '../components/DAvatar.vue'
 import DStar from '../components/DStar.vue'
+import DQuote from '../components/DQuote.vue'
 
 // Direct Icon component supporting both icon and name props
 const Icon = (props: any, { attrs, slots }: any) => {

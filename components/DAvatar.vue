@@ -1,5 +1,7 @@
 <script setup lang="ts">
+import { useId } from 'vue'
 import type { StyleValue } from 'vue'
+
 withDefaults(
   defineProps<{
     frame?: boolean
@@ -9,6 +11,12 @@ withDefaults(
     frame: true
   }
 )
+
+const rawId = useId()
+const uid = rawId.replace(/[^a-zA-Z0-9_-]/g, '_')
+const clipId = `clip_${uid}`
+const maskId = `mask_${uid}`
+const letterId = `letter_${uid}`
 </script>
 
 <template>
@@ -37,15 +45,15 @@ withDefaults(
         style="fill: #fff"
       />
       <g id="InFrameContent">
-        <mask id="AvatarStrokeReveal">
-          <use href="#DLetter" fill="white"></use>
+        <mask :id="maskId">
+          <use :href="`#${letterId}`" fill="white"></use>
         </mask>
-        <clipPath id="_clip1">
+        <clipPath :id="clipId">
           <path
             d="M139.616,1908.51l325.834,176.308l995.358,46.866l647.205,-131.673l-22.317,-631.583l-107.124,-1010.98l-281.2,-160.685l-941.795,-44.635l-622.657,15.622l120.514,901.625l-113.818,839.135Z"
           />
         </clipPath>
-        <g clip-path="url(#_clip1)">
+        <g :clip-path="`url(#${clipId})`">
           <rect
             id="InFrameBG"
             x="106.241"
@@ -56,13 +64,14 @@ withDefaults(
             :style="bgStyle"
           />
           <path
-            id="DLetter"
+            :id="letterId"
+            class="d-letter-animated"
             d="M564.552,223.223l751.209,0c297.776,0 515.187,89.671 652.232,269.014c135.353,181.034 172.575,415.364 111.666,702.989c-59.217,275.782 -171.729,483.041 -337.537,621.778c-170.883,142.12 -419.594,213.18 -746.133,213.18l-814.655,0l383.218,-1806.96l-0,-0.001Zm1007.53,926.321c33.839,-164.115 22.418,-288.471 -34.261,-373.066c-56.679,-84.596 -151.003,-126.894 -282.972,-126.894l-274.09,0l-200.491,954.239l271.551,0c282.55,0 455.971,-151.426 520.263,-454.279Z"
             style="fill-rule: nonzero"
           />
           <path
             id="NewAvatarStroke"
-            mask="url(#AvatarStrokeReveal)"
+            :mask="`url(#${maskId})`"
             d="M191.004,2224.657l281.33,-452.819l-54.789,-339.548l34.79,-312.41l-24.266,-301.726l69.651,-263.448l47.606,-298.948l232.697,-165.802l651.013,43.151l334.184,302.759l30.546,475.01l-136.957,466.01l361.299,-14.012l287.075,181.075l24.39,789.846l-2260.723,-50.655l122.153,-58.482Z"
             style="fill: #fff"
           />
@@ -179,6 +188,12 @@ withDefaults(
 </template>
 
 <style scoped>
+#FrameOuter {
+  stroke: #000;
+  stroke-width: 50px;
+  stroke-linejoin: round;
+}
+.d-letter-animated,
 #DLetter {
   transform-origin: 50% 50%;
   rotate: -45deg;
@@ -197,6 +212,7 @@ withDefaults(
   }
 }
 @media (prefers-reduced-motion: reduce) {
+  .d-letter-animated,
   #DLetter {
     scale: 1.35;
     animation: none;

@@ -235,4 +235,60 @@ blockquote.d-blockquote,
   text-shadow: 0 1px 3px rgba(255, 255, 255, 0.6);
 }
 
+/* DStats Star component icon sizing and color themes */
+.d-stats__icon--single {
+  @apply w-full h-full;
+}
+
+.d-stats__icon--double:first-child {
+  @apply w-2/3 h-auto mt-[20%];
+}
+
+.d-stats__icon--double:last-child {
+  @apply w-2/3 h-auto ml-[20%] -mt-[40%];
+}
+
+.stats--cyan .stats__star--light {
+  fill: #22d3ee;
+}
+.stats--cyan .stats__star--dark {
+  fill: #0891b2;
+}
+.stats--cyan .stats__title,
+.stats--cyan .stats__group-title {
+  stroke: #0891b2;
+}
+
+.stats--neutral .stats__star--light {
+  fill: #94a3b8;
+}
+.stats--neutral .stats__star--dark {
+  fill: #64748b;
+}
+.stats--neutral .stats__title,
+.stats--neutral .stats__group-title {
+  stroke: #475569;
+}
+
+.stats--amber .stats__star--light {
+  fill: #fbbf24;
+}
+.stats--amber .stats__star--dark {
+  fill: #d97706;
+}
+.stats--amber .stats__title,
+.stats--amber .stats__group-title {
+  stroke: #d97706;
+}
+
+/* Avatar Icons for Speech Bubbles & Cards */
+.d-avatar-icon,
+.d-avatar-box {
+  @apply w-10 h-10 rounded-lg border-2 border-black bg-white text-neutral-900 flex items-center justify-center sharp-shadow ss-br-1 ss-black;
+}
+.d-avatar-icon--dark,
+.d-avatar-box--dark {
+  @apply bg-neutral-900 text-amber-400;
+}
+
 

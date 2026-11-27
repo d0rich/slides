@@ -1,28 +1,28 @@
 ---
 theme: seriph
-title: Au-delà de la technique
+title: Mon parcours vers la MIAGE
 info: |
-  Nikolai Dorofeev · Master MIAGE · Projet d’alternance
+  Nikolai Dorofeev · De la Sibérie à Grenoble · Master MIAGE & Alternance Hurence
 transition: slide-left
 layout: d-intro
 colorSchema: light
 ---
 
-# Au-delà de la technique
+# Mon parcours vers la MIAGE
 
 <div class="flex items-center gap-2 mb-4">
   <DChip class="bg-black/60 text-white font-mono text-xs"><DIcon icon="carbon:user" class="inline mr-1" />Nikolai Dorofeev</DChip>
-  <DChip class="bg-green-300 text-green-950 font-mono text-xs"><DIcon icon="carbon:education" class="inline mr-1" />Master MIAGE</DChip>
-  <DChip class="bg-white/20 text-white font-mono text-xs"><DIcon icon="carbon:badge" class="inline mr-1" />Projet d’alternance</DChip>
-  <DChip class="bg-white/20 text-white font-mono text-xs"><DIcon icon="carbon:location" class="inline mr-1" />2026 — Grenoble</DChip>
+  <DChip class="bg-green-300 text-green-950 font-mono text-xs"><DIcon icon="carbon:education" class="inline mr-1" />Master MIAGE UGA</DChip>
+  <DChip class="bg-white/20 text-white font-mono text-xs"><DIcon icon="carbon:badge" class="inline mr-1" />Alternant Hurence</DChip>
+  <DChip class="bg-white/20 text-white font-mono text-xs"><DIcon icon="carbon:location" class="inline mr-1" />Grenoble</DChip>
 </div>
 
-De l’expertise en développement logiciel vers une vision globale des projets, du management et du travail en équipe.
+De l’artisanat du code vers la vision d’ensemble, le management et la résolution de vrais problèmes humains.
 
 <div class="flex gap-6 mt-8">
   <DWrapShape shape-class="d-chip bg-white" filter-class="sharp-shadow ss-br-2 ss-black">
     <DBtn class="text-green-900 font-bold px-6 py-2.5">
-      Découvrir mon projet <DIcon icon="carbon:arrow-right" class="inline ml-1" />
+      Découvrir mon histoire <DIcon icon="carbon:arrow-right" class="inline ml-1" />
     </DBtn>
   </DWrapShape>
   <DWrapShape shape-class="d-chip bg-green-950" filter-class="sharp-shadow ss-br-2 ss-black">
@@ -34,253 +34,273 @@ De l’expertise en développement logiciel vers une vision globale des projets,
 
 ---
 layout: d-slide
-color: cyan
+color: emerald
 hypnosis: true
-character: action
-characterPosition: center
+character: idle
+characterPosition: right
 compactTitle: true
 ---
 
-# Tout semblait aller bien
+# 2021 : Tout semblait tracé en Sibérie
 
-<div class="grid grid-cols-3 gap-6 max-w-5xl mx-auto items-start mt-6">
-  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-cyan-900">
+<div class="grid grid-cols-3 gap-5 max-w-5xl mx-auto items-start mt-6">
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-emerald-900">
     <DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center">
-      <DIcon icon="carbon:code" class="inline mr-1.5 text-cyan-700" /> Expérience
+      <DIcon icon="carbon:certificate" class="inline mr-1.5 text-emerald-700" /> Stabilité & Avenir
     </DCardTitle>
     <p class="text-neutral-800 text-sm leading-relaxed">
-      Plusieurs années d’expérience concrète dans le développement logiciel et les technologies web.
+      Presque diplômé de mon université en Russie, avec déjà un premier emploi en ingénierie logicielle trouvé et sécurisé.
     </p>
     <div class="mt-4 flex gap-2">
-      <DChip class="bg-cyan-600 text-white text-xs"><DIcon icon="carbon:terminal" class="inline mr-1" /> Développement</DChip>
+      <DChip class="bg-emerald-700 text-white text-xs"><DIcon icon="carbon:checkmark-filled" class="inline mr-1" /> Études achevées</DChip>
     </div>
   </DCard>
 
-  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-cyan-900">
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-emerald-900">
     <DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center">
-      <DIcon icon="carbon:certificate" class="inline mr-1.5 text-cyan-700" /> Stabilité
+      <DIcon icon="carbon:user-multiple" class="inline mr-1.5 text-emerald-700" /> L'Entourage
     </DCardTitle>
     <p class="text-neutral-800 text-sm leading-relaxed">
-      Un travail stable, des compétences techniques reconnues et des responsabilités opérationnelles.
+      Un groupe d'amis formidables et soudés, forgé tout au long de mes études, partageant mes passions et mes projets.
     </p>
     <div class="mt-4 flex gap-2">
-      <DChip class="bg-cyan-700 text-white text-xs"><DIcon icon="carbon:checkmark-filled" class="inline mr-1" /> Compétences</DChip>
+      <DChip class="bg-emerald-800 text-white text-xs"><DIcon icon="carbon:collaborate" class="inline mr-1" /> Liens solides</DChip>
     </div>
   </DCard>
 
-  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-cyan-900">
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-emerald-900">
     <DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center">
-      <DIcon icon="carbon:rocket" class="inline mr-1.5 text-emerald-700" /> Évolution
+      <DIcon icon="carbon:location" class="inline mr-1.5 text-emerald-700" /> Le Projet Initial
     </DCardTitle>
     <p class="text-neutral-800 text-sm leading-relaxed">
-      Mais une envie profonde de changement, d’élargir mes horizons et de franchir une nouvelle étape.
+      L’idée simple de m’installer durablement dans ma ville natale en Sibérie, dans le calme, la sérénité et la paix.
     </p>
     <div class="mt-4 flex gap-2">
-      <DChip class="bg-emerald-600 text-white text-xs"><DIcon icon="carbon:growth" class="inline mr-1" /> Ambition</DChip>
+      <DChip class="bg-emerald-900 text-white text-xs"><DIcon icon="carbon:compass" class="inline mr-1" /> Tranquillité</DChip>
     </div>
   </DCard>
 </div>
 
 ---
 layout: d-slide
-color: cyan
+color: red
+compactTitle: true
+dots: true
+dotsOpacity: opacity-20
+---
+
+# 2022 : Le point de rupture
+
+<div class="grid grid-cols-2 gap-8 max-w-4xl mx-auto items-center mt-3">
+  <div class="flex flex-col items-center">
+    <div class="border-4 border-black p-1 bg-black sharp-shadow ss-br-3 ss-black rounded-lg">
+      <img
+        src="/img/fire-nation.gif"
+        alt="Then everything changed when the Fire Nation attacked"
+        class="w-full max-h-52 object-cover rounded"
+      />
+    </div>
+    <p class="text-xs text-red-200 font-mono mt-2 text-center">
+      « And then everything changed... »
+    </p>
+  </div>
+
+  <div class="space-y-3">
+<DQuote direction="left" class="!my-0">
+<template #avatar>
+  <DAvatar :frame="true" class="w-11 h-11 sharp-shadow ss-br-1 ss-black" />
+</template>
+<p class="text-xs font-serif text-neutral-900 leading-snug">
+« La guerre a éclaté. Et même si physiquement rien ne me menaçait directement, l'atmosphère dans le pays a totalement basculé. Je ne me sentais plus du tout chez moi. »
+</p>
+</DQuote>
+
+<DAlert type="warning" class="!my-0">
+<p class="text-xs font-semibold text-neutral-900">
+Une rupture morale et citoyenne : l’impossibilité de poursuivre ma vie comme si de rien n’était.
+</p>
+</DAlert>
+
+<div class="flex gap-2 pt-1">
+<DChip class="bg-red-950 text-red-200 text-xs font-mono"><DIcon icon="carbon:fire" class="inline mr-1" /> Rupture</DChip>
+<DChip class="bg-white text-red-950 text-xs font-bold"><DIcon icon="carbon:compass" class="inline mr-1" /> Départ obligatoire</DChip>
+</div>
+  </div>
+</div>
+
+---
+layout: d-slide
+color: red
 floatingLetters: true
-polyline: true
 compactTitle: true
 ---
 
-# Le chemin déjà parcouru
+# Une question légitime...
 
-<div class="grid grid-cols-2 gap-8 max-w-4xl mx-auto items-start mt-6">
-  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-cyan-900">
-    <DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center">
-      <DIcon icon="carbon:education" class="inline mr-1.5 text-cyan-700" /> Fondations
-    </DCardTitle>
-    <ul class="space-y-3 text-sm text-neutral-800 leading-relaxed">
-      <li class="flex items-start gap-2">
-        <span class="text-cyan-600 font-bold">✔</span>
-        <span>Formation initiale rigoureuse en informatique</span>
-      </li>
-      <li class="flex items-start gap-2">
-        <span class="text-cyan-600 font-bold">✔</span>
-        <span>Expérience professionnelle riche en ingénierie logicielle</span>
-      </li>
-    </ul>
-    <div class="mt-4 flex gap-2">
-      <DChip class="bg-cyan-600 text-white text-xs"><DIcon icon="carbon:code" class="inline mr-1" /> Socle technique</DChip>
-    </div>
-  </DCard>
+<div class="max-w-2xl mx-auto space-y-2 mt-1">
+<DQuote direction="left" class="!my-0">
+<template #avatar>
+  <DAvatar :frame="true" class="w-11 h-11 sharp-shadow ss-br-1 ss-black" />
+</template>
+<p class="text-xs font-serif text-neutral-900 leading-snug font-bold">
+« Vous vous dites sans doute : "Mais quel est le rapport entre la Sibérie, la guerre... et un Master MIAGE ?" »
+</p>
+</DQuote>
 
-  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-cyan-900">
-    <DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center">
-      <DIcon icon="carbon:trophy" class="inline mr-1.5 text-teal-700" /> Réalisations
-    </DCardTitle>
-    <ul class="space-y-3 text-sm text-neutral-800 leading-relaxed">
-      <li class="flex items-start gap-2">
-        <span class="text-teal-600 font-bold">✔</span>
-        <span>Résolution quotidienne de problématiques concrètes</span>
-      </li>
-      <li class="flex items-start gap-2">
-        <span class="text-teal-600 font-bold">✔</span>
-        <span>Création de solutions utiles et intuitives pour les utilisateurs</span>
-      </li>
-    </ul>
-    <div class="mt-4 flex gap-2">
-      <DChip class="bg-teal-600 text-white text-xs"><DIcon icon="carbon:task-complete" class="inline mr-1" /> Pratique réelle</DChip>
-    </div>
-  </DCard>
+<DQuote direction="right" class="!my-0">
+<template #avatar>
+  <div class="d-avatar-icon d-avatar-icon--dark" title="L'Auditoire / Le Jury">
+    <DIcon icon="carbon:user-multiple" class="text-xl" />
+  </div>
+</template>
+<p class="text-xs font-serif text-neutral-800 leading-snug italic">
+« On s'attendait à une soutenance classique sur l'ingénierie logicielle et la gestion de projet, pas à un récit géopolitique ! »
+</p>
+</DQuote>
+
+<DAlert type="question" class="!my-0">
+<p class="text-xs font-semibold text-neutral-900">
+J'ai commencé mon récit d'un peu loin, c'est vrai. Mais ce détour est indispensable pour comprendre la motivation profonde qui m'anime aujourd'hui.
+</p>
+</DAlert>
 </div>
 
 ---
 layout: d-slide
-color: cyan
+color: red
 dots: true
 dotsOpacity: opacity-20
 compactTitle: true
 ---
 
-# Le moment de réflexion
+# Le fil conducteur vers la MIAGE
 
-<div class="max-w-2xl mx-auto space-y-4 mt-2">
-<div class="space-y-1">
-<div class="ml-4">
-<DChip class="bg-cyan-950 text-white text-xs font-mono"><DIcon icon="carbon:user" class="inline mr-1" /> Nikolai Dorofeev</DChip>
-</div>
-<DQuote direction="left" class="!my-0">
-<p class="text-base font-serif text-neutral-900 leading-relaxed">
-« Aller au-delà de la pure exécution : comprendre les besoins réels des utilisateurs, communiquer et peser dans les décisions stratégiques. »
-</p>
-</DQuote>
-</div>
+<div class="grid grid-cols-3 gap-4 max-w-4xl mx-auto items-stretch mt-4">
+  <DCard dense class="force-light flex flex-col justify-between" filter-class="sharp-shadow ss-br-2 ss-red-950">
+    <div>
+      <DCardTitle class="text-sm font-bold font-serif mb-1.5 flex items-center text-red-950">
+        <DIcon icon="carbon:compass" class="inline mr-1.5 text-red-700 text-base" /> 1. L'Exil & la Résilience
+      </DCardTitle>
+      <p class="text-neutral-800 text-xs leading-relaxed">
+        Quitter ses repères, repartir de zéro et s'adapter dans l'urgence : une école de flexibilité et de sang-froid indispensable en gestion de crise.
+      </p>
+    </div>
+    <div class="mt-3">
+      <DChip class="bg-red-950 text-white text-[10px]">Adaptabilité</DChip>
+    </div>
+  </DCard>
 
-<DAlert type="question" class="!my-0">
-<p class="text-sm font-semibold text-neutral-900">
-Développer des compétences complémentaires et pérennes indispensables à l'ère de l'intelligence artificielle.
-</p>
-</DAlert>
+  <DCard dense class="force-light flex flex-col justify-between" filter-class="sharp-shadow ss-br-2 ss-red-950">
+    <div>
+      <DCardTitle class="text-sm font-bold font-serif mb-1.5 flex items-center text-red-950">
+        <DIcon icon="carbon:terminal" class="inline mr-1.5 text-red-700 text-base" /> 2. Le Code comme Moyen
+      </DCardTitle>
+      <p class="text-neutral-800 text-xs leading-relaxed">
+        Le code pour le code ne m'anime pas : la technique n'a de sens que lorsqu'elle résout les blocages réels des personnes sur le terrain.
+      </p>
+    </div>
+    <div class="mt-3">
+      <DChip class="bg-red-800 text-white text-[10px]">Utilité concrète</DChip>
+    </div>
+  </DCard>
 
-<div class="flex justify-center gap-3 pt-1">
-<DChip class="bg-cyan-950 text-cyan-200 text-xs px-3 py-1 font-mono"><DIcon icon="carbon:badge" class="inline mr-1" /> Double compétence</DChip>
-<DChip class="bg-white/80 text-cyan-950 text-xs px-3 py-1 font-bold"><DIcon icon="carbon:compass" class="inline mr-1" /> Vision globale</DChip>
-<DChip class="bg-cyan-600 text-white text-xs px-3 py-1 font-mono"><DIcon icon="carbon:bullhorn" class="inline mr-1" /> Cadrage & Décision</DChip>
-</div>
+  <DCard dense class="force-light flex flex-col justify-between" filter-class="sharp-shadow ss-br-2 ss-red-950">
+    <div>
+      <DCardTitle class="text-sm font-bold font-serif mb-1.5 flex items-center text-red-950">
+        <DIcon icon="carbon:user-multiple" class="inline mr-1.5 text-red-700 text-base" /> 3. L'Essence MIAGE
+      </DCardTitle>
+      <p class="text-neutral-800 text-xs leading-relaxed">
+        L'équilibre parfait : connecter l'expertise technique aux besoins organisationnels et à la dynamique humaine des équipes.
+      </p>
+    </div>
+    <div class="mt-3">
+      <DChip class="bg-red-700 text-white text-[10px]">Homme & Système</DChip>
+    </div>
+  </DCard>
 </div>
 
 ---
 layout: d-slide
-color: yellow
-spinner: true
-character: idle
+color: cyan
+character: profi
 characterPosition: right
 compactTitle: true
 ---
 
-# Au-delà de la technique
+# L'escale en Géorgie : Le vrai sens du code
 
-<div class="grid grid-cols-2 gap-8 max-w-4xl mx-auto items-start mt-6">
-<DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
-<DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center text-red-950">
-<DIcon icon="carbon:warning-alt" class="inline mr-1.5 text-red-600" /> Problème
-</DCardTitle>
-<ul class="space-y-2.5 text-sm text-neutral-800 leading-relaxed">
-<li class="flex items-start gap-2">
-<span class="text-red-600 font-bold">✗</span>
-<span>Un rôle principalement cantonné à la technique</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-red-600 font-bold">✗</span>
-<span>Peu d’implication dans les prises de décision</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-red-600 font-bold">✗</span>
-<span>Une envie d’embrasser les projets dans leur ensemble</span>
-</li>
-</ul>
-<div class="mt-4">
-<DChip class="bg-red-100 text-red-900 text-xs"><DIcon icon="carbon:warning-alt" class="inline mr-1" /> Plafond de rôle</DChip>
-</div>
-</DCard>
-
-<DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
-<DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center text-amber-950">
-<DIcon icon="carbon:growth" class="inline mr-1.5 text-amber-600" /> Solutions
-</DCardTitle>
-<ul class="space-y-2.5 text-sm text-neutral-800 leading-relaxed">
-<li class="flex items-start gap-2">
-<span class="text-yellow-700 font-bold">✔</span>
-<span><strong>Master MIAGE :</strong> associer informatique et management</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-yellow-700 font-bold">✔</span>
-<span><strong>Management :</strong> développer une vision globale et transversale</span>
-</li>
-</ul>
-<div class="mt-4">
-<DChip class="bg-amber-600 text-white text-xs"><DIcon icon="carbon:badge" class="inline mr-1" /> Double compétence</DChip>
-</div>
-</DCard>
+<div class="max-w-xl space-y-4 mt-2">
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-cyan-900">
+    <DCardTitle class="text-base font-bold font-serif mb-1 flex items-center">
+      <DIcon icon="carbon:code" class="inline mr-1.5 text-cyan-700" /> Coder pour les gens, pas pour l'écran
+    </DCardTitle>
+    <p class="text-neutral-800 text-xs leading-relaxed">
+      Je termine mon Bachelor et déménage avec mon entreprise en Géorgie. Succès pro, bon salaire, pays magnifique et gens d'une bonté rare. Mais une révélation s'impose :
+    </p>
+    <ul class="mt-2 space-y-1.5 text-xs text-neutral-800">
+      <li class="flex items-start gap-1.5">
+        <span class="text-cyan-700 font-bold">✦</span>
+        <span>Écrire du code pour le simple plaisir technique ne m’intéressait pas professionnellement.</span>
+      </li>
+      <li class="flex items-start gap-1.5">
+        <span class="text-cyan-700 font-bold">✦</span>
+        <span>Ce qui me passionnait : <strong>résoudre les problèmes concrets de mes collègues et utilisateurs</strong>.</span>
+      </li>
+      <li class="flex items-start gap-1.5">
+        <span class="text-cyan-700 font-bold">✦</span>
+        <span>Contourner les descriptions floues du management pour aller chercher sur le terrain la vraie douleur et le feedback direct.</span>
+      </li>
+    </ul>
+    <div class="mt-3 flex items-center justify-between border-t pt-2">
+      <span class="text-[11px] text-neutral-500">Géorgie : une étape marquante mais temporaire</span>
+      <DChip class="bg-cyan-700 text-white text-xs">Développeur orienté utilisateur</DChip>
+    </div>
+  </DCard>
 </div>
 
 ---
 layout: d-slide
-color: yellow
+color: cyan
 floatingLetters: true
 compactTitle: true
 ---
 
-# Trouver ma place
+# Le choix stratégique : Pourquoi l'Université ?
 
-<div class="grid grid-cols-2 gap-8 max-w-4xl mx-auto items-start mt-6">
-<DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
-<DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center text-amber-950">
-<DIcon icon="carbon:location" class="inline mr-1.5 text-amber-800" /> Problème
-</DCardTitle>
-<ul class="space-y-2.5 text-sm text-neutral-800 leading-relaxed">
-<li class="flex items-start gap-2">
-<span class="text-red-600 font-bold">✗</span>
-<span>Le besoin d’un nouvel environnement stimulant</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-red-600 font-bold">✗</span>
-<span>L’envie de construire de nouvelles relations</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-red-600 font-bold">✗</span>
-<span>Le souhait de m’intégrer pleinement en France</span>
-</li>
-</ul>
-<div class="mt-4">
-<DChip class="bg-amber-100 text-amber-900 text-xs"><DIcon icon="carbon:compass" class="inline mr-1" /> Intégration</DChip>
-</div>
-</DCard>
+<div class="grid grid-cols-2 gap-8 max-w-4xl mx-auto items-start mt-2">
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-cyan-900">
+    <DCardTitle class="text-sm font-bold font-serif mb-0 flex items-center justify-between text-neutral-900">
+      <span class="flex items-center"><DIcon icon="carbon:briefcase" class="inline mr-1.5 text-neutral-600" /> Option A : Emploi direct</span>
+    </DCardTitle>
+    <div class="w-48 mx-auto my-0">
+      <DStats
+        class="stats--neutral"
+        :titles="['Réseau', 'Langue', 'Master', 'Visa', 'Impact']"
+        :values="[2, 2, 1, 2, 3]"
+      />
+    </div>
+    <p class="text-[11px] text-neutral-600 mt-0 text-center italic">
+      Obstacles de visa, intégration linguistique partielle, pas d'ancrage local pérenne.
+    </p>
+  </DCard>
 
-<DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
-<DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center text-amber-950">
-<DIcon icon="carbon:collaborate" class="inline mr-1.5 text-amber-800" /> Solutions
-</DCardTitle>
-<ul class="space-y-2 text-sm text-neutral-800 leading-relaxed">
-<li class="flex items-start gap-2">
-<span class="text-yellow-600 font-bold">✔</span>
-<span><strong>France :</strong> construire ma vie dans un nouveau cadre</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-yellow-600 font-bold">✔</span>
-<span><strong>MIAGE :</strong> évoluer dans un contexte francophone</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-yellow-600 font-bold">✔</span>
-<span><strong>Université :</strong> rencontrer de nouvelles personnes</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-yellow-600 font-bold">✔</span>
-<span><strong>Français :</strong> progresser par la pratique quotidienne</span>
-</li>
-</ul>
-<div class="mt-4">
-<DChip class="bg-yellow-500 text-yellow-950 text-xs"><DIcon icon="carbon:bullhorn" class="inline mr-1" /> Immersion active</DChip>
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-cyan-900">
+    <DCardTitle class="text-sm font-bold font-serif mb-0 flex items-center justify-between text-cyan-950">
+      <span class="flex items-center"><DIcon icon="carbon:education" class="inline mr-1.5 text-cyan-700" /> Option B : Master en France</span>
+    </DCardTitle>
+    <div class="w-48 mx-auto my-0">
+      <DStats
+        class="stats--cyan"
+        :titles="['Réseau', 'Langue', 'Master', 'Visa', 'Impact']"
+        :values="[5, 5, 5, 4, 5]"
+      />
+    </div>
+    <p class="text-[11px] text-cyan-900 font-semibold mt-0 text-center">
+      Amis locaux durables, français quotidien, Master d'État et tremplin d'avenir.
+    </p>
+  </DCard>
 </div>
-</DCard>
-</div>
+
 
 ---
 layout: d-slide
@@ -291,60 +311,60 @@ characterPosition: right
 compactTitle: true
 ---
 
-# Continuer à évoluer
+# Pourquoi la France & Pourquoi la MIAGE ?
 
-<div class="grid grid-cols-2 gap-8 max-w-4xl mx-auto items-start mt-6">
-<DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
-<DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center text-amber-950">
-<DIcon icon="carbon:education" class="inline mr-1.5 text-amber-800" /> Problème
-</DCardTitle>
-<ul class="space-y-2 text-sm text-neutral-800 leading-relaxed">
-<li class="flex items-start gap-2">
-<span class="text-red-600 font-bold">✗</span>
-<span>Un besoin constant de nouvelles compétences</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-red-600 font-bold">✗</span>
-<span>L’ambition d’obtenir un diplôme reconnu de Master</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-red-600 font-bold">✗</span>
-<span>La nécessité d’élargir mon spectre technique</span>
-</li>
-</ul>
-<div class="mt-4">
-<DChip class="bg-amber-100 text-amber-900 text-xs"><DIcon icon="carbon:certificate" class="inline mr-1" /> Exigence académique</DChip>
-</div>
-</DCard>
+<div class="grid grid-cols-2 gap-6 max-w-4xl mx-auto items-start mt-4">
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
+    <DCardTitle class="text-base font-bold font-serif mb-2 flex items-center">
+      <DIcon icon="carbon:flag" class="inline mr-1.5 text-amber-700" /> France & Informatique
+    </DCardTitle>
+    <ul class="space-y-2 text-xs text-neutral-800 leading-relaxed">
+      <li class="flex items-start gap-1.5">
+        <span class="text-amber-700 font-bold">✔</span>
+        <span><strong>La France :</strong> une préférence personnelle forte et assumée.</span>
+      </li>
+      <li class="flex items-start gap-1.5">
+        <span class="text-amber-700 font-bold">✔</span>
+        <span><strong>Informatique :</strong> un socle technique déjà éprouvé qui m'évite de perdre du temps.</span>
+      </li>
+      <li class="flex items-start gap-1.5">
+        <span class="text-amber-700 font-bold">✔</span>
+        <span>« Tout ce qui est code, je peux le lire et l’apprendre sur internet sans profs. »</span>
+      </li>
+    </ul>
+    <div class="mt-3">
+      <DChip class="bg-amber-100 text-amber-900 text-xs">Autonomie technique</DChip>
+    </div>
+  </DCard>
 
-<DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
-<DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center text-amber-950">
-<DIcon icon="carbon:network-4" class="inline mr-1.5 text-amber-800" /> Solutions
-</DCardTitle>
-<ul class="space-y-2 text-sm text-neutral-800 leading-relaxed">
-<li class="flex items-start gap-2">
-<span class="text-yellow-700 font-bold">✔</span>
-<span><strong>MIAGE :</strong> informatique, management et gestion</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-yellow-700 font-bold">✔</span>
-<span><strong>Formation :</strong> approfondir mes connaissances</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-yellow-700 font-bold">✔</span>
-<span><strong>Alternance :</strong> méthodes en situation réelle</span>
-</li>
-</ul>
-<div class="mt-4">
-<DChip class="bg-amber-600 text-white text-xs"><DIcon icon="carbon:terminal" class="inline mr-1" /> Pratique d'entreprise</DChip>
-</div>
-</DCard>
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
+    <DCardTitle class="text-base font-bold font-serif mb-2 flex items-center">
+      <DIcon icon="carbon:mountain" class="inline mr-1.5 text-amber-700" /> L'Humain & Grenoble
+    </DCardTitle>
+    <ul class="space-y-2 text-xs text-neutral-800 leading-relaxed">
+      <li class="flex items-start gap-1.5">
+        <span class="text-amber-700 font-bold">✔</span>
+        <span><strong>La clé du succès :</strong> l'interaction humaine, le cadrage et la communication.</span>
+      </li>
+      <li class="flex items-start gap-1.5">
+        <span class="text-amber-700 font-bold">✔</span>
+        <span><strong>La MIAGE :</strong> la symbiose exacte entre informatique et management.</span>
+      </li>
+      <li class="flex items-start gap-1.5">
+        <span class="text-amber-700 font-bold">✔</span>
+        <span><strong>Grenoble :</strong> dossiers envoyés partout, mais un coup de foudre immédiat pour les Alpes.</span>
+      </li>
+    </ul>
+    <div class="mt-3">
+      <DChip class="bg-amber-600 text-white text-xs">Coup de cœur alpin</DChip>
+    </div>
+  </DCard>
 </div>
 
 <div class="max-w-2xl mx-auto mt-4 text-center">
-<DChip class="bg-yellow-950 text-yellow-300 text-xs font-mono px-4 py-1.5 shadow">
-<DIcon icon="carbon:education" class="inline mr-1.5 text-yellow-400" /> MIAGE : Informatique · Management · Gestion de projet
-</DChip>
+  <DChip class="bg-yellow-950 text-yellow-300 text-xs font-mono px-4 py-1.5 shadow">
+    <DIcon icon="carbon:education" class="inline mr-1.5 text-yellow-400" /> MIAGE Grenoble : Informatique · Management · Décision
+  </DChip>
 </div>
 
 ---
@@ -354,110 +374,97 @@ floatingLetters: true
 compactTitle: true
 ---
 
-# Relier les études à la réalité
+# L'Alternance : Utilité & Indépendance
 
 <div class="grid grid-cols-2 gap-8 max-w-4xl mx-auto items-start mt-6">
-<DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
-<DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center text-amber-950">
-<DIcon icon="carbon:bullhorn" class="inline mr-1.5 text-amber-800" /> Problème
-</DCardTitle>
-<ul class="space-y-2.5 text-sm text-neutral-800 leading-relaxed">
-<li class="flex items-start gap-2">
-<span class="text-red-600 font-bold">✗</span>
-<span>Une formation uniquement théorique ne suffit pas</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-red-600 font-bold">✗</span>
-<span>Je veux continuer à produire et à contribuer</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-red-600 font-bold">✗</span>
-<span>Je souhaite voir l'impact concret de mon travail</span>
-</li>
-</ul>
-<div class="mt-4">
-<DChip class="bg-amber-100 text-amber-900 text-xs"><DIcon icon="carbon:rocket" class="inline mr-1" /> Besoin d'action</DChip>
-</div>
-</DCard>
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
+    <DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center text-amber-950">
+      <DIcon icon="carbon:bullhorn" class="inline mr-1.5 text-amber-800" /> Le besoin d'être utile
+    </DCardTitle>
+    <ul class="space-y-2.5 text-sm text-neutral-800 leading-relaxed">
+      <li class="flex items-start gap-2">
+        <span class="text-amber-700 font-bold">✦</span>
+        <span>Une formation purement théorique ne me suffisait pas.</span>
+      </li>
+      <li class="flex items-start gap-2">
+        <span class="text-amber-700 font-bold">✦</span>
+        <span>Le désir d'apporter immédiatement une valeur tangible à de vraies personnes.</span>
+      </li>
+      <li class="flex items-start gap-2">
+        <span class="text-amber-700 font-bold">✦</span>
+        <span>Gagner ma vie légalement et en toute autonomie en France.</span>
+      </li>
+    </ul>
+    <div class="mt-4">
+      <DChip class="bg-amber-100 text-amber-900 text-xs"><DIcon icon="carbon:certificate" class="inline mr-1" /> Indépendance</DChip>
+    </div>
+  </DCard>
 
-<DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
-<DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center text-amber-950">
-<DIcon icon="carbon:rocket" class="inline mr-1.5 text-amber-800" /> Solutions
-</DCardTitle>
-<ul class="space-y-2 text-sm text-neutral-800 leading-relaxed">
-<li class="flex items-start gap-2">
-<span class="text-yellow-600 font-bold">✔</span>
-<span><strong>Alternance :</strong> associer théorie académique et pratique</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-yellow-600 font-bold">✔</span>
-<span><strong>Hurence :</strong> contribuer directement à des projets réels</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-yellow-600 font-bold">✔</span>
-<span><strong>Travail en équipe :</strong> partager et apprendre des autres</span>
-</li>
-<li class="flex items-start gap-2">
-<span class="text-yellow-600 font-bold">✔</span>
-<span><strong>Initiative :</strong> résoudre activement les problématiques</span>
-</li>
-</ul>
-<div class="mt-4">
-<DChip class="bg-yellow-500 text-yellow-950 text-xs"><DIcon icon="carbon:collaborate" class="inline mr-1" /> Engagement Hurence</DChip>
-</div>
-</DCard>
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-yellow-900">
+    <DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center text-amber-950">
+      <DIcon icon="carbon:collaborate" class="inline mr-1.5 text-amber-800" /> La formule gagnante
+    </DCardTitle>
+    <ul class="space-y-2.5 text-sm text-neutral-800 leading-relaxed">
+      <li class="flex items-start gap-2">
+        <span class="text-yellow-600 font-bold">✔</span>
+        <span><strong>Synergie totale :</strong> tester les concepts de gestion sur le terrain dès le lundi.</span>
+      </li>
+      <li class="flex items-start gap-2">
+        <span class="text-yellow-600 font-bold">✔</span>
+        <span><strong>Immersion française :</strong> rythme pro accélérant la maîtrise culturelle et linguistique.</span>
+      </li>
+      <li class="flex items-start gap-2">
+        <span class="text-yellow-600 font-bold">✔</span>
+        <span><strong>Double statut :</strong> étudiant universitaire et collaborateur engagé.</span>
+      </li>
+    </ul>
+    <div class="mt-4">
+      <DChip class="bg-amber-600 text-white text-xs"><DIcon icon="carbon:rocket" class="inline mr-1" /> Alternance MIAGE</DChip>
+    </div>
+  </DCard>
 </div>
 
 ---
 layout: d-slide
 color: red
 polyline: true
-floatingLetters: true
 compactTitle: true
 ---
 
-# La suite du chemin
+# Pourquoi Hurence ? L'impact plutôt que Jira
 
-<div class="grid grid-cols-2 gap-5 max-w-4xl mx-auto mt-6">
-<DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-red-950">
-<div class="flex items-center justify-between mb-2">
-<h3 class="text-base font-bold font-serif text-red-950 flex items-center"><DIcon icon="carbon:code" class="inline mr-1.5 text-cyan-600" /> 1. Expertise technique</h3>
-<DChip class="bg-cyan-600 text-white text-xs"><DIcon icon="carbon:terminal" class="inline mr-1" /> Socle</DChip>
-</div>
-<p class="text-neutral-800 text-xs leading-relaxed">
-Conserver et consolider la force de mon expérience technique éprouvée dans le développement moderne.
-</p>
-</DCard>
+<div class="grid grid-cols-2 gap-6 max-w-4xl mx-auto items-start mt-4">
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-red-950">
+    <DCardTitle class="text-base font-bold font-serif mb-2 flex items-center text-red-950">
+      <DIcon icon="carbon:task-complete" class="inline mr-1.5 text-red-600" /> Une évaluation humaine de l'approche
+    </DCardTitle>
+    <p class="text-neutral-800 text-xs leading-relaxed">
+      Hurence a été le seul endroit où l'on a cherché à <strong>comprendre ma manière d'aborder et de résoudre les problèmes</strong>, plutôt que de bêtement scanner des mots-clés techniques sur un CV.
+    </p>
+    <div class="mt-3 flex gap-2">
+      <DChip class="bg-red-100 text-red-900 text-xs font-semibold"><DIcon icon="carbon:idea" class="inline mr-1" /> Posture de résolution</DChip>
+    </div>
+  </DCard>
 
-<DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-red-950">
-<div class="flex items-center justify-between mb-2">
-<h3 class="text-base font-bold font-serif text-red-950 flex items-center"><DIcon icon="carbon:user-multiple" class="inline mr-1.5 text-amber-600" /> 2. Leadership humain</h3>
-<DChip class="bg-amber-600 text-white text-xs"><DIcon icon="carbon:collaborate" class="inline mr-1" /> Humain</DChip>
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-red-950">
+    <DCardTitle class="text-base font-bold font-serif mb-2 flex items-center text-red-950">
+      <DIcon icon="carbon:user-multiple" class="inline mr-1.5 text-red-600" /> Petite structure, grand impact
+    </DCardTitle>
+    <p class="text-neutral-800 text-xs leading-relaxed">
+      Une entreprise à taille humaine qui m'offre la liberté d'aller au-delà de mes obligations formelles, d'interagir directement avec les décideurs et de peser sur les orientations réelles.
+    </p>
+    <div class="mt-3 flex gap-2">
+      <DChip class="bg-red-700 text-white text-xs font-semibold"><DIcon icon="carbon:chart-network" class="inline mr-1" /> Influence décisionnelle</DChip>
+    </div>
+  </DCard>
 </div>
-<p class="text-neutral-800 text-xs leading-relaxed">
-Développer mes compétences relationnelles, d'écoute active, de communication et de management d'équipe.
-</p>
-</DCard>
 
-<DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-red-950">
-<div class="flex items-center justify-between mb-2">
-<h3 class="text-base font-bold font-serif text-red-950 flex items-center"><DIcon icon="carbon:chart-network" class="inline mr-1.5 text-emerald-600" /> 3. Vision globale</h3>
-<DChip class="bg-emerald-600 text-white text-xs"><DIcon icon="carbon:compass" class="inline mr-1" /> Projets</DChip>
-</div>
-<p class="text-neutral-800 text-xs leading-relaxed">
-Comprendre les enjeux métiers, la gouvernance des SI et piloter les projets dans leur ensemble.
-</p>
-</DCard>
-
-<DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-red-950">
-<div class="flex items-center justify-between mb-2">
-<h3 class="text-base font-bold font-serif text-red-950 flex items-center"><DIcon icon="carbon:flag" class="inline mr-1.5 text-red-600" /> 4. Avenir en France</h3>
-<DChip class="bg-red-700 text-white text-xs"><DIcon icon="carbon:location" class="inline mr-1" /> Engagement</DChip>
-</div>
-<p class="text-neutral-800 text-xs leading-relaxed">
-Construire durablement ma trajectoire professionnelle et personnelle au sein de l'écosystème français.
-</p>
-</DCard>
+<div class="max-w-2xl mx-auto mt-2">
+  <DAlert type="warning" class="!my-0">
+    <p class="text-xs font-bold text-neutral-900">
+      « Moins de risques d'être un esclave qui transforme machinalement des tickets Jira en code : l'opportunité de construire des solutions utiles et pérennes. »
+    </p>
+  </DAlert>
 </div>
 
 ---
@@ -471,43 +478,45 @@ compactTitle: true
 ---
 
 <div class="max-w-xl flex flex-col">
-<h1 class="text-left !text-3xl !mb-2 max-w-md">Merci pour votre attention</h1>
+  <h1 class="text-left !text-3xl !mb-2 max-w-md">Merci pour votre écoute</h1>
 
-<div class="space-y-1 !my-1">
-<div class="ml-4">
-<DChip class="bg-red-950 text-white text-xs font-mono"><DIcon icon="carbon:user" class="inline mr-1" /> Nikolai Dorofeev</DChip>
-</div>
-<DQuote direction="left" class="!my-0">
-<p class="text-xs font-serif text-neutral-900 leading-snug">
-« De l’artisanat du code vers la vision d’ensemble : mettre mon énergie, mon sérieux et mes compétences au service de projets ambitieux. »
-</p>
-</DQuote>
-</div>
+  <div class="!my-1">
+    <DQuote direction="left" class="!my-0">
+      <template #avatar>
+        <DAvatar class="w-11 h-11 sharp-shadow ss-br-1 ss-black" />
+      </template>
+      <p class="text-xs font-serif text-neutral-900 leading-snug">
+        « Et me voilà aujourd'hui devant vous. Et visiblement, la socialisation se passe plutôt bien ! »
+      </p>
+    </DQuote>
+  </div>
 
-<DCard dense class="force-light mt-2" filter-class="sharp-shadow ss-br-2 ss-black">
-<div class="flex flex-col gap-1.5">
-<div class="flex items-center justify-between border-b pb-1">
-<div>
-<h3 class="text-base font-bold font-serif text-neutral-900">Échanges & Questions</h3>
-<p class="text-xs text-neutral-600">Master MIAGE · Université Grenoble Alpes · Alternance 2026</p>
-</div>
-<DChip class="bg-green-600 text-white text-xs font-bold"><DIcon icon="carbon:checkmark-filled" class="inline mr-1" /> Disponible</DChip>
-</div>
-<div class="flex flex-wrap gap-2 items-center pt-1">
-<a href="mailto:contact@d0rich.me" target="_blank" class="no-underline">
-<DChip class="bg-neutral-900 text-white text-xs font-mono px-3 py-1 hover:bg-neutral-800 transition">
-<DIcon icon="carbon:email" class="inline mr-1" /> contact@d0rich.me
-</DChip>
-</a>
-<a href="https://d0rich.me" target="_blank" class="no-underline">
-<DChip class="bg-amber-500 text-neutral-950 font-mono text-xs font-bold px-3 py-1 hover:bg-amber-400 transition">
-<DIcon icon="carbon:earth" class="inline mr-1" /> d0rich.me
-</DChip>
-</a>
-<DChip class="bg-neutral-100 text-neutral-800 text-xs">
-<DIcon icon="carbon:location" class="inline mr-1" /> Grenoble, France
-</DChip>
-</div>
-</div>
-</DCard>
+  <DCard dense class="force-light mt-2" filter-class="sharp-shadow ss-br-2 ss-black">
+    <div class="flex flex-col gap-1.5">
+      <div class="flex items-center justify-between border-b pb-1">
+        <div>
+          <DCardTitle class="text-base font-bold font-serif mb-0.5 flex items-center text-neutral-900">
+            <DIcon icon="carbon:chat" class="inline mr-1.5 text-neutral-800" /> Échanges & Questions
+          </DCardTitle>
+          <p class="text-xs text-neutral-600">Master MIAGE · Université Grenoble Alpes · Alternance Hurence</p>
+        </div>
+        <DChip class="bg-green-600 text-white text-xs font-bold"><DIcon icon="carbon:checkmark-filled" class="inline mr-1" /> Prêt pour vos questions</DChip>
+      </div>
+      <div class="flex flex-wrap gap-2 items-center pt-1">
+        <a href="mailto:contact@d0rich.me" target="_blank" class="no-underline">
+          <DChip class="bg-neutral-900 text-white text-xs font-mono px-3 py-1 hover:bg-neutral-800 transition">
+            <DIcon icon="carbon:email" class="inline mr-1" /> contact@d0rich.me
+          </DChip>
+        </a>
+        <a href="https://d0rich.me" target="_blank" class="no-underline">
+          <DChip class="bg-amber-500 text-neutral-950 font-mono text-xs font-bold px-3 py-1 hover:bg-amber-400 transition">
+            <DIcon icon="carbon:earth" class="inline mr-1" /> d0rich.me
+          </DChip>
+        </a>
+        <DChip class="bg-neutral-100 text-neutral-800 text-xs">
+          <DIcon icon="carbon:location" class="inline mr-1" /> Grenoble, France
+        </DChip>
+      </div>
+    </div>
+  </DCard>
 </div>

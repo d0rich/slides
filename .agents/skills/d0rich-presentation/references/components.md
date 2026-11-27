@@ -29,27 +29,56 @@ The fundamental content container in the presentation.
 
 ---
 
-## 2. `DQuote` (Comic Speech Bubble)
+## 2. `DQuote` (Comic Speech Bubble with Avatars)
 
-Native Persona dialog bubble with clipped polygon geometry and talker tail.
+Native Persona dialog bubble with clipped polygon geometry, supporting orientation and the **dnet avatar bubble pattern** (placing the speaker avatar outside next to the bubble tail):
 
 ```html
-<div class="space-y-1">
-  <div class="ml-4">
-    <DChip class="bg-cyan-950 text-white text-xs font-mono">
-      <DIcon icon="carbon:user" class="inline mr-1" /> Speaker Name
-    </DChip>
-  </div>
-  <DQuote direction="left" class="!my-0">
-    <p class="text-base font-serif text-neutral-900 leading-relaxed">
-      « Statement or reflection goes here. »
-    </p>
-  </DQuote>
-</div>
+<!-- Speaker bubble (Nikolai) -->
+<DQuote direction="left" avatar="nikolai" class="!my-0">
+  <p class="text-xs font-serif text-neutral-900 leading-snug">
+    « Vous vous dites sans doute : "Quel rapport avec la MIAGE ?" »
+  </p>
+</DQuote>
+
+<!-- Conversational opponent / Jury bubble -->
+<DQuote direction="right" avatar="jury" class="!my-0">
+  <p class="text-xs font-serif text-neutral-800 leading-snug italic">
+    « On s'attendait à de l'ingénierie logicielle, pas à un récit géopolitique ! »
+  </p>
+</DQuote>
 ```
 
-- `direction`: `'left'` or `'right'`.
-- Ensure Markdown blockquote default styles in `styles/index.css` are overridden to `background: transparent !important` so no rectangle is drawn behind the clipped polygon.
+### Avatar Placement & Slots:
+- **Slot `#avatar`**: Place custom avatars directly next to the tail:
+  ```html
+  <DQuote direction="left">
+    <template #avatar>
+      <DAvatar :frame="true" class="w-11 h-11 sharp-shadow ss-br-1 ss-black" />
+    </template>
+    <p>Speech bubble content</p>
+  </DQuote>
+
+  <DQuote direction="right">
+    <template #avatar>
+      <div class="d-avatar-icon d-avatar-icon--dark" title="Audience">
+        <DIcon icon="carbon:user-multiple" class="text-xl" />
+      </div>
+    </template>
+    <p>Audience question</p>
+  </DQuote>
+  ```
+- **CSS Helper Classes for Icons**:
+  - `.d-avatar-icon`: `w-10 h-10 rounded-lg border-2 border-black bg-white text-neutral-900 flex items-center justify-center sharp-shadow ss-br-1 ss-black`
+  - `.d-avatar-icon--dark`: `bg-neutral-900 text-amber-400`
+- **Fallback `avatar` Prop**:
+  - `"nikolai"` (or `"me"`): Renders Nikolai's official Persona `DAvatar` with frame.
+  - `"jury"` (or `"audience"`): Renders Jury icon in `.d-avatar-icon--dark`.
+  - Icon string (e.g. `"carbon:user-speaker"`): Renders icon in `.d-avatar-icon`.
+- **Direction & Tail**:
+  - When `direction="left"`, the tail points to the right; the avatar is placed on the right.
+  - When `direction="right"`, the tail points to the left; the avatar is placed on the left.
+- When an avatar is provided, textual author descriptions are omitted in favor of the visual avatar, saving vertical space.
 
 ---
 
