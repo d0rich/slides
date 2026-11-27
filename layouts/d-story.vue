@@ -8,9 +8,9 @@ defineProps<{
 </script>
 
 <template>
-  <div class="slidev-layout d-story h-full w-full relative overflow-hidden font-dialog text-neutral-900">
+  <div class="slidev-layout d-story h-full w-full relative font-dialog text-neutral-900">
     <!-- Spinning polygon star background and idle character on the right (like d0rich.me) -->
-    <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+    <div class="absolute inset-0 pointer-events-none z-0" aria-hidden="true">
       <DAnimationSpinner class="absolute -left-10 top-1/3 w-[260px] h-[260px]" />
       <DCharacter pose="idle" color="white" class="d-story-character" />
     </div>

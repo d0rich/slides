@@ -8,9 +8,9 @@ defineProps<{
 </script>
 
 <template>
-  <div class="slidev-layout d-essence h-full w-full relative overflow-hidden font-dialog text-white">
+  <div class="slidev-layout d-essence h-full w-full relative font-dialog text-white">
     <!-- Background hypnosis accents and monumental character copied from d0rich.me SkillsSection -->
-    <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+    <div class="absolute inset-0 pointer-events-none z-0" aria-hidden="true">
       <DAnimationHypnosis
         class="absolute inset-0 mx-auto right-2/3 top-20 w-80 -rotate-12"
       />

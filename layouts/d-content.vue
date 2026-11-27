@@ -13,7 +13,7 @@ defineProps<{
     <DBackgroundLine preset="sections" color="fill-red-700" />
 
     <!-- Dynamic Letter Shapes copied directly from d0rich.me ContentSection -->
-    <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden" aria-hidden="true">
+    <div class="absolute inset-0 pointer-events-none z-0" aria-hidden="true">
       <DAnimationFloatingLetter
         class="absolute w-56 inset-0 left-1/3 mx-auto"
         path-class="fill-red-700"

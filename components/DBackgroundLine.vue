@@ -113,7 +113,7 @@ defineExpose({
 
 <template>
   <div
-    class="d-background-line-container pointer-events-none absolute inset-0 z-0 h-full w-full overflow-hidden"
+    class="d-background-line-container pointer-events-none absolute inset-0 z-0 h-full w-full"
     :class="filterClass"
     aria-hidden="true"
   >

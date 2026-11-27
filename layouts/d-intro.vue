@@ -7,7 +7,7 @@ defineProps<{
 </script>
 
 <template>
-  <div class="slidev-layout d-intro h-full w-full flex flex-row overflow-hidden font-dialog text-white">
+  <div class="slidev-layout d-intro h-full w-full flex flex-row font-dialog text-white">
     <!-- Left Polygon Banner with d-bw background -->
     <div class="d-intro__banner flex-none w-[34%] h-full relative flex items-center justify-center p-6">
       <div class="relative z-10 flex flex-col items-center justify-center">
@@ -18,7 +18,7 @@ defineProps<{
     </div>
 
     <!-- Right Content Area -->
-    <div class="d-intro__content flex-1 h-full flex flex-col justify-center px-12 py-8 overflow-hidden" :class="$props.class">
+    <div class="d-intro__content flex-1 h-full flex flex-col justify-center px-12 py-8" :class="$props.class">
       <slot />
     </div>
   </div>

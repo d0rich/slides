@@ -6,15 +6,15 @@ defineProps<{
 </script>
 
 <template>
-  <div class="slidev-layout d-default h-full w-full relative overflow-hidden font-dialog text-neutral-100 bg-neutral-900">
+  <div class="slidev-layout d-default h-full w-full relative font-dialog text-neutral-100 bg-neutral-900">
     <!-- Halftone dots background overlay -->
     <div class="absolute inset-0 pointer-events-none d-dots-overlay-white opacity-10 z-0" aria-hidden="true" />
 
     <!-- Slide Header/Footer accents -->
     <div class="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-red-600 via-amber-500 to-cyan-500 z-20" />
 
-    <!-- Slide Content -->
-    <div class="relative z-10 h-full w-full flex flex-col p-10 overflow-hidden" :class="$props.class">
+    <!-- Content -->
+    <div class="relative z-10 h-full w-full flex flex-col p-10" :class="$props.class">
       <slot />
     </div>
 
