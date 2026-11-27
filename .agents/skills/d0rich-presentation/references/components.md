@@ -108,3 +108,48 @@ Used for idle and action poses.
 
 - `pose`: `'idle'` (thoughtful hand-on-chin pose), `'action'` (dynamic reaching pose), `'profi'` (confident standing pose).
 - In `d-slide`, usually controlled via frontmatter: `character: idle`, `characterPosition: right`.
+
+---
+
+## 7. `DStats` (Persona 5 Star Radar Chart)
+
+The iconic Persona 5 5-point radar polygon star chart from `@d0rich/esprit-design`. Visualizes 5 skills or parameters on a geometric star grid.
+
+```html
+<DStats
+  group-title="Compétences"
+  :titles="['Frontend', 'Backend', 'Architecture', 'Gestion de projet', 'Communication']"
+  :values="[5, 4, 4, 3, 4]"
+  class="max-w-md mx-auto"
+/>
+```
+
+### Props:
+- `groupTitle`: Header label for the radar diagram.
+- `titles`: Array of exactly 5 labels corresponding to the 5 star vertices.
+- `values`: Array of 5 numeric ratings (1 to 5).
+
+---
+
+## 8. `DStar` (Persona Star Component)
+
+Decorative Persona 5 angular star and rating indicator.
+
+```html
+<!-- Single decorative Persona star with black border -->
+<DStar :size="32" color="#fde047" />
+
+<!-- Animated spinning star -->
+<DStar :size="48" color="#ef4444" animated />
+
+<!-- Star rating indicator (e.g. 4 out of 5 stars) -->
+<DStar :rating="4" :max="5" :size="20" color="#fde047" />
+```
+
+### Props:
+- `size`: Width and height in px (number or CSS string, default `24`).
+- `color`: Star fill/stroke color (default `#facc15`).
+- `rating`: Optional rating number (1-5); if specified, renders a horizontal row of rating stars.
+- `max`: Maximum stars in rating mode (default `5`).
+- `animated`: Adds rotation or pulse animation.
+- `filterClass`: Sharp shadow or drop shadow filter classes.

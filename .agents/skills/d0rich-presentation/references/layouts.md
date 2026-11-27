@@ -59,7 +59,33 @@ Summary description paragraph here.
 
 ---
 
-## 3. Narrative Color Arcs
+## 3. `d-dark` (Dedicated Persona Dark Layout)
+
+A high-contrast dark layout built on the deep neutral theme (`radial-gradient(#262626, #0a0a0a)`):
+- Inherits all `d-slide` parameters (`compactTitle`, `polyline`, `floatingLetters`, `character`, `dots`, `spinner`, `hypnosis`).
+- Uses white halftone dots (`dotsColor: white`), crisp white text, and maximum contrast for paper cards and radar charts.
+
+```yaml
+---
+layout: d-dark
+compactTitle: true
+character: action
+polyline: true
+---
+
+# Dark Slide Title
+
+<div class="grid grid-cols-2 gap-6 max-w-4xl mx-auto mt-6">
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-black">
+    <DCardTitle class="text-lg font-bold font-serif mb-2">Dark Slide Card</DCardTitle>
+    <p class="text-neutral-800 text-sm">Crisp white card on deep dark background.</p>
+  </DCard>
+</div>
+```
+
+---
+
+## 4. Narrative Color Arcs
 
 To maintain visual harmony across a multi-slide deck, group slides into themed color chapters rather than jumping between random colors:
 

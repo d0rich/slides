@@ -157,3 +157,54 @@ compactTitle: true
   </DCard>
 </div>
 ```
+
+---
+
+## Pattern 4: Persona Dark Slide with Star Radar Chart (`DStats` & `DStar`)
+
+Ideal for profile statistics, parameter radars, or technical skills evaluation:
+
+```markdown
+---
+layout: d-dark
+compactTitle: true
+character: action
+characterPosition: right
+polyline: true
+dots: true
+---
+
+# Profil & Compétences
+
+<div class="grid grid-cols-2 gap-8 max-w-4xl mx-auto items-center mt-4">
+  <DCard dense class="force-light" filter-class="sharp-shadow ss-br-2 ss-black">
+    <DCardTitle class="text-lg font-bold font-serif mb-2 flex items-center justify-between">
+      <span>Paramètres Clés</span>
+      <DStar :size="24" color="#fde047" />
+    </DCardTitle>
+    <div class="space-y-3 text-sm text-neutral-800">
+      <div class="flex justify-between items-center">
+        <span>Génie Logiciel</span>
+        <DStar :rating="5" :size="16" color="#ca8a04" />
+      </div>
+      <div class="flex justify-between items-center">
+        <span>Architecture Web</span>
+        <DStar :rating="5" :size="16" color="#ca8a04" />
+      </div>
+      <div class="flex justify-between items-center">
+        <span>Gestion & Cadrage</span>
+        <DStar :rating="4" :size="16" color="#ca8a04" />
+      </div>
+    </div>
+  </DCard>
+
+  <div class="flex justify-center">
+    <DStats
+      group-title="Évaluation Persona"
+      :titles="['Dev Web', 'Architecture', 'Systèmes', 'Management', 'Communication']"
+      :values="[5, 5, 4, 3, 4]"
+      class="max-w-xs scale-90"
+    />
+  </div>
+</div>
+```

@@ -26,6 +26,7 @@ import DCharacter from '../components/DCharacter.vue'
 import DMask from '../components/DMask.vue'
 import DBackgroundLine from '../components/DBackgroundLine.vue'
 import DAvatar from '../components/DAvatar.vue'
+import DStar from '../components/DStar.vue'
 
 // Direct Icon component supporting both icon and name props
 const Icon = (props: any, { attrs, slots }: any) => {
@@ -66,6 +67,7 @@ export default defineAppSetup(({ app }) => {
     DMask,
     DBackgroundLine,
     DAvatar,
+    DStar,
     Icon
   }
 

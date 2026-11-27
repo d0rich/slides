@@ -24,10 +24,10 @@ This skill documents how to build and style high-impact presentations in Slidev 
 
 ## Detailed References
 
-- [Layouts Reference](./references/layouts.md): Parameters and usage for `d-slide`, `d-intro`, `d-story`, and others.
-- [Components Reference](./references/components.md): How to use `DCard`, `DQuote` (speech bubbles), `DAlert`, `DChip`, `DBtn`, and `DCharacter`.
+- [Layouts Reference](./references/layouts.md): Parameters and usage for `d-slide`, `d-dark`, `d-intro`, `d-story`, and others.
+- [Components Reference](./references/components.md): How to use `DCard`, `DQuote` (speech bubbles), `DAlert`, `DChip`, `DBtn`, `DCharacter`, `DStats` (Star radar), and `DStar`.
 - [Icons Workflow](./references/icons.md): Searching, verifying (HTTP 200), and using Iconify icons.
-- [Slide Examples](./examples/slide-examples.md): Copy-paste slide templates.
+- [Slide Examples](./examples/slide-examples.md): Copy-paste slide templates including dark layout with star radar charts.
 
 ---
 
