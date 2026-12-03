@@ -4,6 +4,9 @@ title: Au-delà de la technique
 info: |
   Nikolai Dorofeev · De la Sibérie à Grenoble · Master MIAGE & Alternance Hurence
 transition: slide-left
+slideNumbers: true
+slideNumbersTotal: true
+slideNumbersPosition: right
 layout: d-intro
 colorSchema: light
 ---

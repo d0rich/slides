@@ -94,3 +94,19 @@ To maintain visual harmony across a multi-slide deck, group slides into themed c
 - **Arc 2: Cyan** (`#22d3ee` $\rightarrow$ `#0e7490`) — Engineering experience, reflection, problem exploration
 - **Arc 3: Yellow** (`#fde047` $\rightarrow$ `#ca8a04`) — Motivation, bridging academia and industry, deep dive
 - **Arc 4: Red** (`#ef4444` $\rightarrow$ `#991b1b`) — Strategic roadmap, conclusion, call-to-action, Q&A
+
+---
+
+## 5. Slide Numbering (`slide-bottom.vue`)
+
+A Persona-style number chip (`06 / 16`, black skewed box with white sharp shadow) is rendered on every slide by the root `slide-bottom.vue` layer, so it also appears in exports. Cover slides (`layout: d-intro`) never show it.
+
+Deck-wide options (headmatter of the first slide):
+
+| Property | Type | Default | Description |
+|---|---|---|---|
+| `slideNumbers` | `boolean` | `true` | Turn numbering on/off for the whole deck |
+| `slideNumbersTotal` | `boolean` | `true` | Show `07 / 16` instead of `07` |
+| `slideNumbersPosition` | `'right' \| 'left'` | `'right'` | Corner placement |
+
+Per-slide option: `slideNumber: false` hides the number on that slide.
